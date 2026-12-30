@@ -1,2 +1,2 @@
-# MSA-studio
+# MSA-Studio
 MSA Studio Website

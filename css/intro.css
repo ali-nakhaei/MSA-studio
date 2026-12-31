@@ -21,8 +21,8 @@ body {
 
 #flowfield {
     position: absolute;
-    width: min(82vw, 900px);
-    height: min(68vh, 560px);
+    width: min(92vw, 900px);
+    height: min(82vh, 560px);
     border: 1px solid #dededb;
     background: #fafaf8;
 }

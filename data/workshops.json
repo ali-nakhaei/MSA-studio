@@ -1,0 +1,62 @@
+
+
+
+[
+  {
+    "id": "workshop-01",
+    "title": "Workshop 01",
+    "subtitle": "Computational Design",
+    "year": "2024",
+    "cover": "images/workshops/workshop-01/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": [
+      "images/workshops/workshop-01/image-01.jpg",
+      "images/workshops/workshop-01/image-02.jpg"
+    ]
+  },
+  {
+    "id": "workshop-02",
+    "title": "Workshop 02",
+    "subtitle": "Generative Design",
+    "year": "2024",
+    "cover": "images/workshops/workshop-02/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": []
+  },
+  {
+    "id": "workshop-03",
+    "title": "Workshop 03",
+    "subtitle": "Material Systems",
+    "year": "2023",
+    "cover": "images/workshops/workshop-03/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": []
+  },
+  {
+    "id": "workshop-04",
+    "title": "Workshop 04",
+    "subtitle": "Digital Fabrication",
+    "year": "2023",
+    "cover": "images/workshops/workshop-04/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": []
+  },
+  {
+    "id": "workshop-05",
+    "title": "Workshop 05",
+    "subtitle": "Parametric Architecture",
+    "year": "2022",
+    "cover": "images/workshops/workshop-05/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": []
+  },
+  {
+    "id": "workshop-06",
+    "title": "Workshop 06",
+    "subtitle": "Experimental Structures",
+    "year": "2022",
+    "cover": "images/workshops/workshop-06/cover.jpg",
+    "description": "Description of the workshop goes here.",
+    "images": []
+  }
+]

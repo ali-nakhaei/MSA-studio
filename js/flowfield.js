@@ -1,86 +1,118 @@
 
-
-
 const canvas = document.getElementById("flowfield");
 const ctx = canvas.getContext("2d");
 
-let width, height;
+let width;
+let height;
 let time = 0;
 
 function resizeCanvas() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
-    width = window.innerWidth;
-    height = window.innerHeight;
+    width = rect.width;
+    height = rect.height;
 
     canvas.width = width * dpr;
     canvas.height = height * dpr;
 
-    canvas.style.width = width + "px";
-    canvas.style.height = height + "px";
-
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 
-function drawFlowField() {
-    ctx.clearRect(0, 0, width, height);
+function vectorField(x, y) {
 
-    const spacing = 13;
-    const lineCount = Math.ceil(height / spacing);
+    let vx = 1;
+    let vy = 0;
 
-    for (let i = 0; i < lineCount; i++) {
+    // Smooth background movement
+    vx += 0.18 * Math.sin(y * 0.008 + time);
+    vy += 0.22 * Math.sin(x * 0.006 + time * 0.7);
 
-        const baseY = i * spacing;
+    // Organic magnetic centers
+    const centers = [
+        [0.22, 0.25, 1.5],
+        [0.48, 0.65, -1.8],
+        [0.76, 0.28, 1.6],
+        [0.78, 0.78, -1.4],
+        [0.35, 0.85, 0.9]
+    ];
 
-        ctx.beginPath();
+    for (const [cx, cy, strength] of centers) {
 
-        for (let x = -10; x <= width + 10; x += 5) {
+        const dx = x / width - cx;
+        const dy = y / height - cy;
 
-            let y = baseY;
+        const distance = dx * dx + dy * dy;
+        const influence = Math.exp(-distance * 18);
 
-            // Broad flowing waves
-            y += 17 * Math.sin(x * 0.003 + time + i * 0.025);
-            y += 9 * Math.sin(x * 0.007 - time * 0.7);
+        vx += -dy * strength * influence * 3;
+        vy += dx * strength * influence * 3;
+    }
 
-            // Local contour distortions
-            const centers = [
-                [width * 0.18, height * 0.25, 65],
-                [width * 0.52, height * 0.55, -85],
-                [width * 0.82, height * 0.35, 70],
-                [width * 0.72, height * 0.85, -55]
-            ];
+    const length = Math.sqrt(vx * vx + vy * vy);
 
-            for (const [cx, cy, strength] of centers) {
+    return {
+        x: vx / length,
+        y: vy / length
+    };
+}
 
-                const dx = (x - cx) / 150;
-                const dy = (baseY - cy) / 100;
+function drawStreamline(startY) {
 
-                const influence = Math.exp(
-                    -(dx * dx + dy * dy)
-                );
+    let x = 0;
+    let y = startY;
 
-                y += strength * influence;
-            }
+    ctx.beginPath();
+    ctx.moveTo(x, y);
 
-            if (x === -10) {
-                ctx.moveTo(x, y);
-            } else {
-                ctx.lineTo(x, y);
-            }
+    for (let i = 0; i < 260; i++) {
+
+        const v1 = vectorField(x, y);
+
+        const midX = x + v1.x * 3;
+        const midY = y + v1.y * 3;
+
+        const v2 = vectorField(midX, midY);
+
+        x += v2.x * 4;
+        y += v2.y * 4;
+
+        if (
+            x < 0 ||
+            x > width ||
+            y < 0 ||
+            y > height
+        ) {
+            break;
         }
 
-        const shade = 45 + (i % 5) * 15;
+        ctx.lineTo(x, y);
+    }
 
-        ctx.strokeStyle = `rgb(${shade}, ${shade}, ${shade})`;
-        ctx.lineWidth = 0.65;
-        ctx.stroke();
+    ctx.stroke();
+}
+
+function draw() {
+
+    ctx.clearRect(0, 0, width, height);
+
+    const spacing = 12;
+
+    ctx.lineWidth = 0.65;
+
+    for (let y = 0; y < height; y += spacing) {
+
+        ctx.strokeStyle = "rgba(35, 35, 35, 0.68)";
+
+        drawStreamline(y);
     }
 
     time += 0.002;
-    requestAnimationFrame(drawFlowField);
+
+    requestAnimationFrame(draw);
 }
 
 window.addEventListener("resize", resizeCanvas);
 
 resizeCanvas();
-drawFlowField();
+draw();

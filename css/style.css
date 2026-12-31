@@ -161,3 +161,74 @@ footer {
     }
 }
 
+
+
+/* Single Workshop */
+
+.single-workshop {
+    padding: 60px 7%;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 55px;
+    color: #777;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.workshop-detail-header {
+    margin-bottom: 40px;
+}
+
+.workshop-detail-header h1 {
+    font-size: clamp(38px, 6vw, 70px);
+    font-weight: 400;
+}
+
+.workshop-detail-header h2 {
+    font-size: 18px;
+    font-weight: 400;
+    color: #777;
+    margin-top: 12px;
+}
+
+.workshop-detail-header span {
+    display: block;
+    margin-top: 12px;
+    color: #999;
+    font-size: 12px;
+}
+
+.workshop-cover img {
+    display: block;
+    width: 100%;
+    max-height: 650px;
+    object-fit: cover;
+}
+
+.workshop-description {
+    max-width: 750px;
+    margin: 45px 0;
+    line-height: 1.9;
+    color: #555;
+}
+
+.workshop-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.workshop-gallery img {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .workshop-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+

@@ -1,6 +1,6 @@
 
 /* ==============================
-    General Settings */
+    General Settings
 ================================ */
 
 
@@ -85,7 +85,7 @@ Hero Section
 }
 
 .hero-divider {
-    width: 200px;
+    width: 300px;
     height: 1px;
     background-color: #999;
     margin-top: 25px;
@@ -302,22 +302,18 @@ Hero Section
 }
 
 .team-section {
-    margin-top: 70px;
-}
-
-.team-section h2 {
-    font-size: 28px;
-    font-weight: 400;
-    margin-bottom: 30px;
+    margin: 70px auto 0;
+    max-width: 850px;
+    text-align: center;
 }
 
 .team-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 20px;
-    max-width: 850px;
     margin: 0 auto;
 }
+
 
 .team-member img {
     width: 100%;

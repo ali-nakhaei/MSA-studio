@@ -322,7 +322,9 @@ Hero Section
     color: #666;
 }
 
-/* Team Grid */
+/* ==============================
+Team Grid
+================================ */
 
 .team-grid {
     display: grid;

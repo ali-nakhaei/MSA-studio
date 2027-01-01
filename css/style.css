@@ -63,6 +63,13 @@ header {
     letter-spacing: -6px;
 }
 
+.hero-divider {
+    width: 65px;
+    height: 1px;
+    background-color: #999;
+    margin-top: 25px;
+}
+
 .hero p {
     margin-top: 18px;
     font-size: 12px;
@@ -261,7 +268,3 @@ header {
     }
 
 }
-
-
-
-

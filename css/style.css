@@ -243,3 +243,66 @@ footer {
 }
 
 
+/* Hamburger Menu */
+
+header {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 25px 7%;
+    z-index: 10;
+}
+
+.menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    width: 25px;
+    height: 2px;
+    background: #222;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 65px;
+    right: 7%;
+    background: #f7f7f5;
+    padding: 18px 25px;
+    border: 1px solid #ddd;
+}
+
+.dropdown-menu.active {
+    display: flex;
+}
+
+.dropdown-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+/* Hero Navigation */
+
+.hero-nav {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.hero-nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+
+
+

@@ -57,10 +57,10 @@ header {
 }
 
 .hero h1 {
-    font-size: clamp(72px, 11vw, 150px);
+    font-size: clamp(60px, 8vw, 115px);
     font-weight: 400;
     line-height: 0.95;
-    letter-spacing: -6px;
+    letter-spacing: -4px;
 }
 
 .hero-divider {
@@ -101,7 +101,7 @@ header {
 ================================ */
 
 .workshops-page {
-    padding: 75px 7%;
+    padding: 55px 7%;
 }
 
 .page-intro {
@@ -124,8 +124,10 @@ header {
 .workshops-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 28px;
-    row-gap: 48px;
+    column-gap: 24px;
+    row-gap: 38px;
+    max-width: 1100px;
+    margin: 0 auto;
 }
 
 .workshop-card {

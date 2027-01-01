@@ -1,31 +1,27 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MSA Studio | Architecture & Design</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
 <body>
 
     <header>
-        <a href="index.html" class="logo">
-            MSA STUDIO
-        </a>
+        <button class="menu-toggle" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-        <nav>
+        <nav class="dropdown-menu">
             <a href="home.html">Home</a>
-            <a href="workshops.html">Workshops</a>
-            <a href="about.html">About</a>
         </nav>
     </header>
 
     <main>
         <section class="hero">
             <h1>Architecture<br>& Design</h1>
+
             <p>EXPLORING SPACE, MATERIAL AND TECHNOLOGY</p>
+
+            <nav class="hero-nav">
+                <a href="workshops.html">Workshops</a>
+                <a href="about.html">About</a>
+            </nav>
         </section>
     </main>
 
@@ -33,5 +29,5 @@
         © 2027 MSA Studio
     </footer>
 
+    <script src="js/menu.js"></script>
 </body>
-</html>

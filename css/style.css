@@ -1,38 +1,46 @@
-
-
-/* General Settings */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f7f7f5;
-    color: #222;
-}
-
 /* Header */
 
 header {
-    padding: 30px 7%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 20px 7%;
+    z-index: 10;
+}
+
+.menu-toggle {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
 }
 
-.logo {
-    font-size: 24px;
-    font-weight: bold;
-    letter-spacing: 2px;
+.menu-toggle span {
+    width: 25px;
+    height: 2px;
+    background: #222;
 }
 
-nav a {
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 65px;
+    right: 7%;
+    background: #f7f7f5;
+    padding: 18px 25px;
+    border: 1px solid #ddd;
+}
+
+.dropdown-menu.active {
+    display: flex;
+}
+
+.dropdown-menu a {
     text-decoration: none;
     color: #222;
-    margin-left: 30px;
     font-size: 14px;
 }
 

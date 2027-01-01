@@ -348,11 +348,11 @@ Hero Section
 ================================ */
 
 .about-intro {
-    max-width: 850px;
+    max-width: 950px;
     margin: 30px auto 40px;
     padding: 30px 40px;
     background-color: #eeeee9;
-    border: 1px solid #ddd;
+    border: 1px solid #FFFFFF;
     text-align: center;
 }
 

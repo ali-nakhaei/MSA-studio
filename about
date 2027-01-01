@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About | MSA Studio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="home.html" class="home-link">Home</a>
+    </header>
+
+    <main class="about-page">
+
+        <section class="about-intro">
+            <h1>About MSA Studio</h1>
+
+            <p>
+                Your introduction about MSA Studio goes here.
+            </p>
+        </section>
+
+        <section class="team-section">
+
+            <h2>Our Team</h2>
+
+            <div class="team-grid">
+
+                <div class="team-member">
+                    <img src="images/team/member-01.jpg" alt="Team Member 1">
+                    <h3>Member Name</h3>
+                    <a href="#" target="_blank">Personal Website ↗</a>
+                </div>
+
+                <div class="team-member">
+                    <img src="images/team/member-02.jpg" alt="Team Member 2">
+                    <h3>Member Name</h3>
+                    <a href="#" target="_blank">Personal Website ↗</a>
+                </div>
+
+                <div class="team-member">
+                    <img src="images/team/member-03.jpg" alt="Team Member 3">
+                    <h3>Member Name</h3>
+                    <a href="#" target="_blank">Personal Website ↗</a>
+                </div>
+
+                <div class="team-member">
+                    <img src="images/team/member-04.jpg" alt="Team Member 4">
+                    <h3>Member Name</h3>
+                    <a href="#" target="_blank">Personal Website ↗</a>
+                </div>
+
+                <div class="team-member">
+                    <img src="images/team/member-05.jpg" alt="Team Member 5">
+                    <h3>Member Name</h3>
+                    <a href="#" target="_blank">Personal Website ↗</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2027 MSA Studio
+    </footer>
+
+</body>
+</html>

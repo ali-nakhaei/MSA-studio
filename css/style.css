@@ -48,10 +48,11 @@ header {
 
 .home-link {
     font-size: 18px;
+    
 }
 
 .logo {
-    font-size: 20px;
+    font-size: 16px;
     font-weight: bold;
     letter-spacing: 2px;
 }
@@ -307,7 +308,7 @@ Hero Section
 }
 
 .team-grid {
-    margin-top: 100px;
+    margin-top: 130px;
     display: grid;
     grid-template-columns: repeat(5, 150px);
     justify-content: center;

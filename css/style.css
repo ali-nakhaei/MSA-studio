@@ -305,16 +305,13 @@ header {
 .team-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 24px;
-}
-
-.team-member {
-    min-width: 0;
+    gap: 20px;
+    max-width: 850px;
 }
 
 .team-member img {
     width: 100%;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
     display: block;
     background-color: #e9e9e6;

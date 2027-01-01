@@ -292,56 +292,6 @@ Hero Section
 
 }
 
-
-/* ==============================
-    ABOUT PAGE
-================================ */
-
-.about-page {
-    padding: 55px 7%;
-}
-
-
-.team-section {
-    margin-top: 70px;
-}
-
-.team-grid {
-    margin-top: 40px;
-    display: grid;
-    grid-template-columns: repeat(5, 150px);
-    justify-content: center;
-    gap: 20px;
-    width: 100%;
-}
-
-
-.team-member img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    display: block;
-    background-color: #e9e9e6;
-}
-
-.team-member h3 {
-    font-size: 15px;
-    font-weight: 400;
-    margin-top: 12px;
-}
-
-.team-member a {
-    display: inline-block;
-    margin-top: 7px;
-    font-size: 12px;
-    color: #777;
-    text-decoration: none;
-}
-
-.team-member a:hover {
-    opacity: 0.5;
-}
-
 /* ==============================
     ABOUT PAGE
 ================================ */
@@ -353,11 +303,13 @@ Hero Section
 .team-section {
     margin-top: 70px;
 }
+
+/* About Intro Box */
 
 .about-intro {
     width: 80%;
     max-width: 850px;
-    margin: 30px auto;
+    margin: 30px auto 0;
     padding: 35px 45px;
     background-color: #e9e9e6;
     border: 1px solid #d5d5d0;
@@ -370,13 +322,17 @@ Hero Section
     color: #666;
 }
 
+/* Team Grid */
+
 .team-grid {
     display: grid;
     grid-template-columns: repeat(5, 150px);
     justify-content: center;
     gap: 20px;
-    margin: 45px auto 0;
+    margin: 40px auto 0;
 }
+
+/* Team Members */
 
 .team-member img {
     width: 100%;

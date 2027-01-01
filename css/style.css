@@ -31,6 +31,57 @@ header {
     opacity: 0.5;
 }
 
+/* Hero Section */
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(60px, 8vw, 115px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -4px;
+}
+
+.hero-divider {
+    width: 65px;
+    height: 1px;
+    background-color: #999;
+    margin-top: 25px;
+}
+
+.hero p {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 2px;
+}
+
+.hero-nav {
+    display: flex;
+    justify-content: center;
+    gap: 42px;
+    margin-top: 32px;
+}
+
+.hero-nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+    transition: opacity 0.2s ease;
+}
+
+.hero-nav a:hover {
+    opacity: 0.5;
+}
+
 
 /* ==============================
    WORKSHOPS GALLERY
